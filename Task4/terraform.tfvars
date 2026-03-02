@@ -1,0 +1,17 @@
+project = "future20"
+cloud_id = "CHANGEME"
+folder_id = "CHANGEME"
+yandex_token = "CHANGEME"
+zone = "ru-central1-a"
+public_subnet_cidr = "10.30.1.0/24"
+private_subnet_cidr = "10.30.2.0/24"
+ssh_ingress_cidr = "0.0.0.0/0"
+ssh_public_key = "CHANGEME"
+image_family = "ubuntu-2004-lts"
+vm_cores = 2
+vm_memory_gb = 2
+boot_disk_size_gb = 15
+boot_disk_type = "network-ssd"
+data_disk_size_gb = 20
+object_storage_access_key = "CHANGEME"
+object_storage_secret_key = "CHANGEME"
